@@ -39,7 +39,7 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 rmSync(RUN, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
-if (!existsSync(join(EXTENSIONS, 'node_modules', 'cortico-world-compose'))) { console.error('run bench/setup.sh first (links this package into bench/extensions)'); process.exit(2); }
+if (!existsSync(join(EXTENSIONS, 'node_modules', '@beitawang', 'cortico-world-compose'))) { console.error('run bench/setup.sh first (links this package into bench/extensions)'); process.exit(2); }
 
 // seed a new install, as the app does on its first start
 await import(pathToFileURL(join(COOPANION, 'build', 'cortico', 'src', 'extensions', 'runtime.ts')).href);

@@ -1,5 +1,7 @@
 # cortico-world-compose
 
+npm 包：`@beitawang/cortico-world-compose`。内容与 `cortico-world-compose` 0.5.0 相同，之后在这个包名下继续。
+
 Owner: `src/definition.ts`、`src/world.ts`、`src/tools.ts`
 
 作曲 World:bot 把音乐写下来，World 用 SoundFont 渲染成 WAV,回执给出文件位置和量出来的事实。写的东西有两种尺寸：乐句(一两句，立刻能听，存在乐句本里)和整首
